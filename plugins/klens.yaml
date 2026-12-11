@@ -4,32 +4,32 @@ kind: Plugin
 metadata:
   name: klens
 spec:
-  version: v0.33.0
+  version: v0.33.1
   platforms:
     - bin: kubectl-klens
-      uri: https://github.com/PixiBixi/kubectl-klens/releases/download/v0.33.0/kubectl-klens_0.33.0_Linux_x86_64.tar.gz
-      sha256: 15458cf7d7b6079ddf8f2d5cf3bab02be04d76efb2328b81e03a6403facbaea7
+      uri: https://github.com/PixiBixi/kubectl-klens/releases/download/v0.33.1/kubectl-klens_0.33.1_Linux_x86_64.tar.gz
+      sha256: db23d2b20a6f4aa10a2082689f01ea8361fd03ea4fb674e497021ddc73804b9d
       selector:
         matchLabels:
           os: linux
           arch: amd64
     - bin: kubectl-klens
-      uri: https://github.com/PixiBixi/kubectl-klens/releases/download/v0.33.0/kubectl-klens_0.33.0_Linux_arm64.tar.gz
-      sha256: 829337bbab8d53b919e7dbb0022e97e07f06ec16189072ecb5083bb485f792f3
+      uri: https://github.com/PixiBixi/kubectl-klens/releases/download/v0.33.1/kubectl-klens_0.33.1_Linux_arm64.tar.gz
+      sha256: 70ab0b0da1ba93847be3deebb0f7386d6e2480461b14a699c5bc0fa198e5ab9e
       selector:
         matchLabels:
           os: linux
           arch: arm64
     - bin: kubectl-klens
-      uri: https://github.com/PixiBixi/kubectl-klens/releases/download/v0.33.0/kubectl-klens_0.33.0_Darwin_x86_64.tar.gz
-      sha256: a460637c2f7ef02a8ddb4fd62e8f8a8a305b24ce0487c1dd9df2079f80452901
+      uri: https://github.com/PixiBixi/kubectl-klens/releases/download/v0.33.1/kubectl-klens_0.33.1_Darwin_x86_64.tar.gz
+      sha256: 60d1d84edbd385f705213775d241d8574c82fe47b5e867a45bdbe40fdb77ff55
       selector:
         matchLabels:
           os: darwin
           arch: amd64
     - bin: kubectl-klens
-      uri: https://github.com/PixiBixi/kubectl-klens/releases/download/v0.33.0/kubectl-klens_0.33.0_Darwin_arm64.tar.gz
-      sha256: 27b239916f0fc03db65b07d1e8b8e6cc78c84f04a0a3f0e996e9e8a249dde0f3
+      uri: https://github.com/PixiBixi/kubectl-klens/releases/download/v0.33.1/kubectl-klens_0.33.1_Darwin_arm64.tar.gz
+      sha256: 5baef422b0118b32308170f6b88d04f88e62aba9732b51149a6cae3de4f98373
       selector:
         matchLabels:
           os: darwin
