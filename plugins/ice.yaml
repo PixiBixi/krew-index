@@ -4,32 +4,32 @@ kind: Plugin
 metadata:
   name: ice
 spec:
-  version: v0.16.0
+  version: v0.17.0
   platforms:
     - bin: kubectl-ice
-      uri: https://github.com/PixiBixi/kubectl-ice/releases/download/v0.16.0/kubectl-ice_0.16.0_Linux_x86_64.tar.gz
-      sha256: 24355cad75589c6862d2c0118e981409d80fd4bf55612723dd00e9d3c57d4260
+      uri: https://github.com/PixiBixi/kubectl-ice/releases/download/v0.17.0/kubectl-ice_0.17.0_Linux_x86_64.tar.gz
+      sha256: 7c3975951889131805a959f223fcb16f3cc7c733f95f307f37c2d6bbeb074687
       selector:
         matchLabels:
           os: linux
           arch: amd64
     - bin: kubectl-ice
-      uri: https://github.com/PixiBixi/kubectl-ice/releases/download/v0.16.0/kubectl-ice_0.16.0_Linux_arm64.tar.gz
-      sha256: 0572723814c75509c86e172da74a583f7739140b12a64bbddd8135336c9f63bc
+      uri: https://github.com/PixiBixi/kubectl-ice/releases/download/v0.17.0/kubectl-ice_0.17.0_Linux_arm64.tar.gz
+      sha256: f72f9b302dd5b58f37a089040b7e1b400d9ad9c94b65e7658ac17134cb60de1f
       selector:
         matchLabels:
           os: linux
           arch: arm64
     - bin: kubectl-ice
-      uri: https://github.com/PixiBixi/kubectl-ice/releases/download/v0.16.0/kubectl-ice_0.16.0_Darwin_x86_64.tar.gz
-      sha256: e35750e926cdbed39dfeb079508c74239a51fe5a1987f84ef87f134183d30124
+      uri: https://github.com/PixiBixi/kubectl-ice/releases/download/v0.17.0/kubectl-ice_0.17.0_Darwin_x86_64.tar.gz
+      sha256: b809beacba00e8c3a5462fe97b5b3030cbe4b5c514be578b1350e052949f3e14
       selector:
         matchLabels:
           os: darwin
           arch: amd64
     - bin: kubectl-ice
-      uri: https://github.com/PixiBixi/kubectl-ice/releases/download/v0.16.0/kubectl-ice_0.16.0_Darwin_arm64.tar.gz
-      sha256: 59a082bfc0a28f3356818a7e0ea92db604ab260651701e741d40acfad14e1921
+      uri: https://github.com/PixiBixi/kubectl-ice/releases/download/v0.17.0/kubectl-ice_0.17.0_Darwin_arm64.tar.gz
+      sha256: f39c83c8f1102bc88aaa472cd5e3b902d8dd666182262afac50ca56e1475fb43
       selector:
         matchLabels:
           os: darwin
